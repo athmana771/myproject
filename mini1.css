@@ -1,0 +1,103 @@
+body {
+    text-align: center;
+    background-image: url("asttro.jpg") ;
+    background-size:cover ;
+    background-image: -moz-linear-gradient(50);
+}
+
+h3 {
+    text-align: center;
+    font-size: 30px;
+    font-style: italic;
+
+}
+
+#container {
+    position: absolute;
+    top: 300px;
+    left: 300px;
+    width: 1000px;
+    height: 200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+   /* text-align: center;*/
+    border: 2px solid rgba(14, 83, 136, 0.449);
+    /*text-align: center;*/
+    margin: 0 auto;
+    background-image: url("stars.jpg") ;
+    background-size:cover ;
+    border-radius: 25px;
+
+
+    
+}
+
+
+#box1 {
+    border-radius: 80px;
+    height: 80px;
+    width: 200px;
+    background-color: rgba(23, 4, 60, 0.511);
+    display: inline-block;
+    
+
+}
+#box2 {
+    border-radius: 80px;
+    height: 80px;
+    width: 200px;
+   background-color: rgba(23, 4, 60, 0.511);
+    display: inline-block;
+    
+}
+ #box3 {
+    border-radius: 80px;
+    height: 80px;
+    width: 200px;
+    background-color: rgba(23, 4, 60, 0.511);
+    display: inline-block;
+    
+}
+ #box4 {
+    border-radius: 80px;
+    height: 80px;
+    width: 200px;
+    background-color: rgba(23, 4, 60, 0.511);
+    display: inline-block;
+    
+}
+h3 {
+    transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: ease-in;
+}
+h3:hover {
+    background-color: rgba(2, 9, 49, 0.547);
+    color: beige;
+    font-size: 20px;
+    transform: translatez(25px);
+    
+   
+   }
+
+h1 {
+  animation-duration: 1s;
+  animation-name: slide-in;
+}
+
+@keyframes slide-in {
+  from {
+    translate: 150vw 0;
+    scale: 200% 1;
+  }
+
+  to {
+    translate: 0 0;
+    scale: 100% 1;
+  }
+}
+   
+
+
